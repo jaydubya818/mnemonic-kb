@@ -8,3 +8,7 @@ dist/
 .mnemonic/index.json
 .mnemonic/backlinks.json
 tmp/
+
+# Added by daily-repo-improvement
+build/
+npm-debug.log*
